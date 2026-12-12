@@ -1,3 +1,4 @@
+//https://www.codewars.com/kata/56abc5e63c91630882000057
 #include <string>
 #include <algorithm>
 #include <cctype>
